@@ -32,6 +32,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>CSharp_SolidPrinciples_WithoutOCP.PaymentProcesser</StartupObject>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -43,8 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="2.OCP\WithOCP.cs" />
+    <Compile Include="2.OCP\WithoutOCP.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="1.SRP\WithOutSRP.cs" />
+    <Compile Include="1.SRP\WithSRP.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
